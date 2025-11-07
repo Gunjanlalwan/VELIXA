@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Website Email</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #F8F9FA;
+        }
+
+        .email-container {
+            border-radius: 8px;
+            box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5);
+            color: #FFFFFF;
+        }
+
+        .email-header img {
+            margin-bottom: 20px;
+        }
+
+        .email-body h1 {
+            color: black;
+            font-size: 28px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .email-body p {
+            color: #444444;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .btn-start {
+            background-color: #FF9900;
+            color: #FFFFFF;
+            padding: 15px 40px;
+            border-radius: 5px;
+            text-transform: uppercase;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .email-footer {
+            border-top: 1px solid #444444;
+            padding-top: 20px;
+        }
+
+        .email-footer p {
+            color: #666666;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .email-footer a {
+            color: black;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .btn-start {
+                padding: 10px 30px;
+                font-size: 16px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .btn-start {
+                padding: 8px 25px;
+                font-size: 14px;
+            }
+
+            .email-body h1 {
+                font-size: 24px;
+            }
+
+            .email-body p {
+                font-size: 14px;
+            }
+        }
+
+        .content {
+            background-color: #F9F9F9;
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th,
+        td {
+            border: 1px solid #202020;
+            padding: 6px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 col-md-10 col-12 email-container p-4">
+                <div class="email-header text-center">
+                    <img src="https://oryko.in/static/media/oryko1.aa0bf9c1ef5928c5c741.png" alt="" width="130">
+                </div>
+                <hr style="background-color: black;">
+                <div class="email-body text-center">
+                    <h1>Thanks For Signing Up !</h1>
+                    <div>
+                        <div class="content">
+                            <p>Here, is Your Sign Up Details</p>
+                            <table style="color: #202020;">
+                                <tr>
+                                    <th>ACCOUNT EMAIL</th>
+                                    <td> <%= email %>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th>PASSWORD</th>
+                                    <td> <%= password %>
+                                    </td>
+                                </tr>
+                            </table>
+                            <h2 class="mt-4" style="color: rgb(255, 84, 33); font-weight: bold; ">Thanks</h2>
+                        </div>
+                    </div>
+                    <p style="color: #999999; font-size: 14px; text-align: center; margin-top: 30px;">
+                        <a href="https://oryko.in/">support@oryko.in</a>.
+                    </p>
+                </div>
+                <div class="email-footer text-center">
+                    <p>
+                        Copyrights © Oryko, All rights reserved. <br>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Bootstrap JS and dependencies -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+
+</html>
